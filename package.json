@@ -1,0 +1,38 @@
+{
+  "name": "license-key-manager-bot",
+  "version": "2.0.0",
+  "description": "Telegram Bot for managing license keys with Firebase backend - Matching web dashboard functionality",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram-bot",
+    "license-key-manager",
+    "firebase",
+    "key-management",
+    "admin-panel"
+  ],
+  "author": "Paing Zin Htet",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url-here"
+  },
+  "bugs": {
+    "url": "your-issues-url-here"
+  },
+  "homepage": "your-homepage-url-here"
+}
